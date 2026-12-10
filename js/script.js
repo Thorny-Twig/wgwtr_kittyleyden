@@ -62,7 +62,7 @@
           throw new Error("Submission failed");
         }
 
-        // Redirect only after successful submission
+        // Successful submission
         window.location.href = "thank-you.html";
         return;
 
